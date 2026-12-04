@@ -1,0 +1,81 @@
+{
+  "appName": { "message": "待办事项" },
+  "appDescription": { "message": "一个简洁现代的 Chrome 待办事项插件，使用本地存储。" },
+  "addToTodoContextMenu": { "message": "添加到待办事项" },
+  "readLaterContextMenu": { "message": "稍后阅读" },
+  "readLaterPrefix": { "message": "稍后阅读：" },
+  "addSuccessHint": { "message": "添加成功！可点击插件图标查看。" },
+  "dashboardTitle": { "message": "待办事项 - 管理中心" },
+  "viewStats": { "message": "查看统计" },
+  "viewStatsShort": { "message": "统计" },
+  "manageCategories": { "message": "管理分类" },
+  "manageCategoriesShort": { "message": "分类管理" },
+  "toggleTheme": { "message": "切换主题" },
+  "addInputPlaceholder": { "message": "输入新任务并按回车..." },
+  "reminderLabel": { "message": "⏰ 提醒:" },
+  "dailyRecurring": { "message": "每日重复 🔁" },
+  "addButton": { "message": "添加" },
+  "searchPlaceholder": { "message": "搜索任务或分类..." },
+  "filterAll": { "message": "全部" },
+  "filterActive": { "message": "未完成" },
+  "filterCompleted": { "message": "已完成" },
+  "selectAll": { "message": "全选" },
+  "batchMove": { "message": "移动" },
+  "batchDelete": { "message": "删除" },
+  "batchModeBtn": { "message": "批量操作" },
+  "exitBatchModeBtn": { "message": "退出批量" },
+  "exportBtn": { "message": "导出数据" },
+  "importBtn": { "message": "导入数据" },
+  "clearCompleted": { "message": "清理已完成任务" },
+  "statsTitle": { "message": "任务统计" },
+  "statsRange7": { "message": "最近 7 天" },
+  "statsRange30": { "message": "最近 30 天" },
+  "statsSummary": {
+    "message": "周期内累计新增: <b>$totalCreated$</b> | 累计完成: <b>$totalCompleted$</b> | 平均完成率: <b>$rate$%</b>",
+    "placeholders": {
+      "totalCreated": { "content": "$1" },
+      "totalCompleted": { "content": "$2" },
+      "rate": { "content": "$3" }
+    }
+  },
+  "itemsLeft": {
+    "message": "剩余 $count$ 个事项",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "plural": { "content": "$2" }
+    }
+  },
+  "editHint": { "message": "双击事项可快速修改，拖动可以排序" },
+  "editCategoryHint": { "message": "双击分类名可快速修改" },
+  "selectColor": { "message": "选择颜色" },
+  "confirmDelete": {
+    "message": "确定要删除选中的 $count$ 个任务吗？",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "confirmDeleteCategory": {
+    "message": "确定要删除分类 \"$name$\" 吗？原属于该分类的任务将自动归类到“常规”。",
+    "placeholders": {
+      "name": { "content": "$1" }
+    }
+  },
+  "parseError": { "message": "解析失败" },
+  "defaultCategoryError": { "message": "默认分类不能删除" },
+  "categoryExistsError": { "message": "分类名称已存在" },
+  "legendCreated": { "message": "■ 新增" },
+  "legendCompleted": { "message": "■ 完成" },
+  "openDashboard": { "message": "打开管理中心" },
+  "openDashboardShort": { "message": "管理中心" },
+  "toggleThemeShort": { "message": "切换模式" },
+  "categoryNamePlaceholder": { "message": "分类名称" },
+  "catGeneral": { "message": "常规" },
+  "catWork": { "message": "工作" },
+  "catLife": { "message": "生活" },
+  "catStudy": { "message": "学习" },
+  "dashboardPageTitle": { "message": "待办事项 - 管理中心" },
+  "popupPageTitle": { "message": "待办事项 - 快速添加" },
+  "pinTask": { "message": "置顶任务" },
+  "unpinTask": { "message": "取消置顶" },
+  "popupMoreTasksHint": { "message": "还有更多任务，打开管理中心查看更多" }
+}
